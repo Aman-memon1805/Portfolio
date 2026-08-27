@@ -1,0 +1,372 @@
+/* =========================================
+   HERO SECTION
+   ========================================= */
+
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    background: #07070A; 
+    overflow: hidden;
+}
+
+/* Subtle Violet Glow */
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    top: 10%;
+    right: -150px;
+
+    background: rgba(139, 92, 246, 0.12);
+
+    filter: blur(120px);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+/* Subtle Blue Glow */
+
+.hero-section::after {
+    content: "";
+    position: absolute;
+
+    width: 400px;
+    height: 400px;
+
+    bottom: -150px;
+    left: -150px;
+
+    background: rgba(56, 189, 248, 0.07);
+
+    filter: blur(120px);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   HERO CONTENT
+   ========================================= */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+
+.hero-greeting {
+    font-family: "JetBrains Mono", monospace;
+
+    color: #A78BFA;
+    margin: 0 1rem !important;
+    font-size: 1rem;
+    font-weight: 500;
+
+    letter-spacing: 1px;
+}
+
+
+.hero-name {
+    margin-top: 1rem;
+    font-family: "Playwrite NG Modern", cursive;
+
+    font-size: clamp(3.5rem, 7vw, 6rem);
+
+    font-weight: 700;
+
+    color: #F8FAFC;
+
+    letter-spacing: -3px;
+
+    line-height: 1;
+
+    margin-bottom: 1rem;
+
+    background: linear-gradient(
+        90deg,
+        #F8FAFC 0%,
+        #A78BFA 45%,
+        #38BDF8 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-typewriter {
+    margin-top: 1rem;
+    font-family: "JetBrains Mono", monospace;
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    font-weight: 500;
+    color: #A78BFA;
+    min-height: 50px;
+}
+
+.cursor {
+    color: #38BDF8;
+    font-weight: 300;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+
+    51%, 100% {
+        opacity: 0;
+    }
+}
+
+/* Gradient Highlight */
+
+.gradient-text {
+
+    background: linear-gradient(
+        135deg,
+        #8B5CF6,
+        #38BDF8
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+}
+
+
+/* =========================================
+   HERO BUTTONS
+   ========================================= */
+
+.hero-buttons {
+    margin-top: 2rem;
+    display: flex;
+
+    gap: 1rem;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 2.5rem;
+}
+
+
+/* Primary Button */
+
+.hero-primary-btn {
+
+    background: linear-gradient(
+        135deg,
+        #8B5CF6,
+        #6366F1
+    );
+
+    color: #ffffff;
+
+    padding: 0.75rem 1.5rem;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    border: none;
+
+    transition: all 0.3s ease;
+}
+
+
+.hero-primary-btn:hover {
+
+    color: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 30px rgba(139, 92, 246, 0.3);
+}
+
+
+/* Secondary Button */
+
+.hero-secondary-btn {
+
+    color: #F8FAFC;
+
+    padding: 0.75rem 1.5rem;
+
+    border-radius: 8px;
+
+    border: 1px solid #2A2A35;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+
+.hero-secondary-btn:hover {
+
+    color: #38BDF8;
+
+    border-color: #38BDF8;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   CODE CARD
+   ========================================= */
+
+.code-card {
+
+    position: relative;
+
+    width: 100%;
+    max-width: 470px;
+
+    background: rgba(17, 17, 22, 0.8);
+
+    border: 1px solid rgba(139, 92, 246, 0.25);
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.4),
+        0 0 40px rgba(139, 92, 246, 0.08);
+
+    transition: all 0.4s ease;
+}
+
+
+.code-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: rgba(139, 92, 246, 0.5);
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.5),
+        0 0 50px rgba(139, 92, 246, 0.15);
+}
+
+
+/* Code Header */
+
+.code-header {
+
+    display: flex;
+
+    gap: 8px;
+
+    padding: 16px;
+
+    border-bottom: 1px solid #252530;
+}
+
+
+.code-header span {
+
+    width: 11px;
+    height: 11px;
+
+    border-radius: 50%;
+
+    background: #8B5CF6;
+}
+
+
+.code-header span:nth-child(2) {
+    background: #38BDF8;
+}
+
+
+.code-header span:nth-child(3) {
+    background: #A78BFA;
+}
+
+
+/* Code Content */
+
+.code-content {
+
+    padding: 25px;
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.85rem;
+
+    line-height: 1.7;
+
+    color: #94A3B8;
+}
+
+
+.code-content p {
+    margin: 0;
+}
+
+
+.code-indent {
+    padding-left: 25px;
+}
+
+
+.code-purple {
+    color: #C084FC;
+}
+
+
+.code-blue {
+    color: #38BDF8;
+}
+
+
+.code-green {
+    color: #86EFAC;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-name {
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-socials {
+        justify-content: center;
+    }
+
+}
+
+
+

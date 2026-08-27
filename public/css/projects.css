@@ -1,0 +1,294 @@
+/* =========================================
+   PROJECTS SECTION
+========================================= */
+
+.projects-section {
+    position: relative;
+    padding: 100px 0;
+    background: #07070A;
+}
+
+
+/* Section label */
+
+.projects-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.projects-heading .section-number {
+    color: #8B5CF6;
+}
+
+.projects-heading .section-label {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   MAIN TITLE
+========================================= */
+
+.projects-title {
+    max-width: 650px;
+    margin-bottom: 60px;
+}
+
+.projects-title h2 {
+    color: #F8FAFC;
+
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+.projects-title p {
+    color: #94A3B8;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   PROJECT CARD
+========================================= */
+
+.project-card {
+    position: relative;
+
+    margin-bottom: 70px;
+
+    background: rgba(17, 17, 22, 0.65);
+
+    border: 1px solid #252530;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(139, 92, 246, 0.45);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.35),
+        0 0 30px rgba(139, 92, 246, 0.06);
+}
+
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+
+.project-image {
+    position: relative;
+
+    height: 390px;
+
+    overflow: hidden;
+
+    background: #111116;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: top;
+
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.03);
+}
+
+
+/* Subtle overlay */
+
+.project-image-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(139, 92, 246, 0.08),
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   PROJECT CONTENT
+========================================= */
+
+.project-content {
+    padding: 40px;
+}
+
+.project-number {
+    display: inline-block;
+
+    color: #8B5CF6;
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.75rem;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 12px;
+}
+
+.project-content h3 {
+    color: #F8FAFC;
+
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: 1.8rem;
+
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+.project-content > p {
+    color: #94A3B8;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   TECHNOLOGIES
+========================================= */
+
+.project-tech {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 25px;
+}
+
+.project-tech span {
+    padding: 6px 11px;
+
+    color: #A78BFA;
+
+    background: rgba(139, 92, 246, 0.08);
+
+    border: 1px solid rgba(139, 92, 246, 0.15);
+
+    border-radius: 6px;
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.75rem;
+}
+
+
+/* =========================================
+   PROJECT LINKS
+========================================= */
+
+.project-links {
+    display: flex;
+
+    gap: 20px;
+}
+
+.project-links a {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #CBD5E1;
+
+    text-decoration: none;
+
+    font-size: 0.9rem;
+
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+.project-links a:hover {
+    color: #38BDF8;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .project-image {
+        height: 320px;
+    }
+
+    .project-content {
+        padding: 30px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .projects-section {
+        padding: 80px 0;
+    }
+
+    .projects-heading {
+        justify-content: center;
+    }
+
+    .projects-title {
+        text-align: center;
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .project-card {
+        margin-bottom: 40px;
+    }
+
+    .project-image {
+        height: 250px;
+    }
+
+    .project-content {
+        padding: 25px;
+    }
+
+}

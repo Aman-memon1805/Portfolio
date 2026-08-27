@@ -1,0 +1,445 @@
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+.contact-section {
+    position: relative;
+
+    padding: 110px 0;
+
+    background: #07070A;
+
+    overflow: hidden;
+}
+
+
+/* Background Glow */
+
+.contact-section::before {
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    right: -200px;
+    bottom: -200px;
+
+    background: rgba(139, 92, 246, 0.08);
+
+    filter: blur(120px);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.contact-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 50px;
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.9rem;
+
+    letter-spacing: 2px;
+}
+
+
+.contact-heading .section-number {
+    color: #8B5CF6;
+}
+
+
+.contact-heading .section-label {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   LEFT SIDE
+========================================= */
+
+.contact-info {
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.contact-info h2 {
+    color: #F8FAFC;
+
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+
+    font-weight: 600;
+
+    line-height: 1.15;
+
+    margin-bottom: 20px;
+}
+
+
+.contact-description {
+    color: #94A3B8;
+
+    line-height: 1.8;
+
+    max-width: 470px;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================================
+   EMAIL
+========================================= */
+
+.contact-email {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    width: fit-content;
+
+    text-decoration: none;
+
+    margin-bottom: 30px;
+}
+
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    color: #A78BFA;
+
+    background: rgba(139, 92, 246, 0.1);
+
+    border: 1px solid rgba(139, 92, 246, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+
+.contact-email span {
+    display: block;
+
+    color: #64748B;
+
+    font-size: 0.8rem;
+
+    margin-bottom: 2px;
+}
+
+
+.contact-email p {
+    color: #CBD5E1;
+
+    margin: 0;
+
+    font-size: 0.95rem;
+
+    transition: color 0.3s ease;
+}
+
+
+.contact-email:hover p {
+    color: #38BDF8;
+}
+
+
+.contact-email:hover .contact-icon {
+    border-color: #8B5CF6;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   SOCIALS
+========================================= */
+
+.contact-socials {
+    display: flex;
+
+    gap: 12px;
+}
+
+
+.contact-socials a {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    color: #94A3B8;
+
+    background: #0D0D12;
+
+    border: 1px solid #252530;
+
+    border-radius: 9px;
+
+    font-size: 1.15rem;
+
+    transition: all 0.3s ease;
+}
+
+
+.contact-socials a:hover {
+    color: #A78BFA;
+
+    border-color: #8B5CF6;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 25px rgba(139, 92, 246, 0.12);
+}
+
+
+/* =========================================
+   CONTACT FORM
+========================================= */
+
+.contact-form {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 35px;
+
+    background: rgba(17, 17, 22, 0.7);
+
+    border: 1px solid #252530;
+
+    border-radius: 16px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+
+.contact-form label {
+    display: block;
+
+    color: #CBD5E1;
+
+    font-size: 0.85rem;
+
+    font-weight: 500;
+
+    margin-bottom: 8px;
+}
+
+
+.form-group {
+    margin-top: 20px;
+}
+
+
+/* Input + Textarea */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+
+    color: #F8FAFC;
+
+    background: #0D0D12;
+
+    border: 1px solid #252530;
+
+    border-radius: 8px;
+
+    padding: 12px 14px;
+
+    font-size: 0.9rem;
+
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+
+.contact-form textarea {
+    resize: vertical;
+
+    min-height: 140px;
+}
+
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #4B5563;
+}
+
+
+/* Focus */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #8B5CF6;
+
+    box-shadow:
+        0 0 0 3px rgba(139, 92, 246, 0.08);
+}
+
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.contact-submit-btn {
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 13px 20px;
+
+    color: #FFFFFF;
+
+    background: linear-gradient(
+        135deg,
+        #8B5CF6,
+        #6366F1
+    );
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+
+.contact-submit-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 30px rgba(139, 92, 246, 0.25);
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .contact-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contact-email {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contact-socials {
+        justify-content: center;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .contact-section {
+        padding: 80px 0;
+    }
+
+    .contact-heading {
+        justify-content: center;
+
+        margin-bottom: 35px;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+
+}
+
+.contact-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 16px;
+    margin-bottom: 18px;
+
+    border-radius: 8px;
+    font-size: 0.9rem;
+
+    opacity: 1;
+    transform: translateY(0);
+
+    transition:
+        opacity 0.5s ease,
+        transform 0.5s ease;
+}
+
+.contact-alert.hide-alert {
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+
+/* Success */
+
+.success-alert {
+    color: #86efac;
+
+    background: rgba(34, 197, 94, 0.08);
+
+    border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+
+/* Error */
+
+.error-alert {
+    color: #fca5a5;
+
+    background: rgba(239, 68, 68, 0.08);
+
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}

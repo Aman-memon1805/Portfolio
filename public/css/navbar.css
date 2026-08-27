@@ -1,0 +1,214 @@
+body{
+    background-color: #07070A;
+    color: #F8FAFC;
+    margin: 0;
+    padding: 0;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #F8FAFC;
+}
+
+/* p {
+    color: #94A3B8;
+} */
+
+/* =========================================
+   PORTFOLIO NAVBAR
+   Theme: Graphite + Violet + Ice Blue
+   ========================================= */
+
+.custom-navbar {
+    background: rgba(17, 17, 22, 0.75);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border-bottom: 1px solid rgba(75, 45, 144, 0.15);
+
+    padding: 0.85rem 0;
+    transition: all 0.3s ease;
+}
+
+
+/* =========================================
+   BRAND / LOGO
+   ========================================= */
+
+.custom-navbar .navbar-brand {
+    color: #F8FAFC !important;
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+
+    background: linear-gradient(
+        90deg,
+        #F8FAFC 0%,
+        #A78BFA 45%,
+        #38BDF8 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+/* Optional gradient effect for brand name
+
+.custom-navbar .navbar-brand:hover {
+    background: linear-gradient(
+        135deg,
+        #8B5CF6,
+        #38BDF8
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+} */
+
+
+/* =========================================
+   NAVIGATION LINKS
+   ========================================= */
+
+.custom-navbar .nav-link {
+    position: relative;
+
+    color: #94A3B8 !important;
+
+    font-weight: 500;
+
+    padding: 0.5rem 1.2rem !important;
+
+    transition: color 0.3s ease;
+}
+
+
+/* Hover */
+
+.custom-navbar .nav-link:hover {
+    color: #F8FAFC !important;
+}
+
+
+/* Active Link */
+
+.custom-navbar .nav-link.active {
+    color: #F8FAFC !important;
+}
+
+
+/* Animated underline */
+
+.custom-navbar .nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #8B5CF6,
+        #38BDF8
+    );
+
+    transform: translateX(-50%);
+
+    transition: width 0.3s ease;
+
+    border-radius: 10px;
+}
+
+
+/* Show underline */
+
+.custom-navbar .nav-link:hover::after,
+.custom-navbar .nav-link.active::after {
+
+    width: 50%;
+}
+
+
+/* =========================================
+   RESUME BUTTON
+   ========================================= */
+
+.btn-outline-custom {
+
+    color: #A78BFA;
+
+    border: 1px solid #8B5CF6;
+
+    font-weight: 600;
+
+    border-radius: 8px;
+
+    padding: 0.5rem 1.2rem;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Resume Button Hover */
+
+.btn-outline-custom:hover {
+
+    color: #ffffff;
+
+    border-color: transparent;
+
+    background: linear-gradient(
+        135deg,
+        #8B5CF6,
+        #6366F1
+    );
+
+    box-shadow:
+        0 0 20px rgba(139, 92, 246, 0.35);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   MOBILE HAMBURGER
+   ========================================= */
+
+.custom-navbar .navbar-toggler {
+
+    border: 1px solid rgba(139, 92, 246, 0.3);
+
+    box-shadow: none;
+}
+
+
+/* Remove Bootstrap focus glow */
+
+.custom-navbar .navbar-toggler:focus {
+
+    box-shadow:
+        0 0 0 2px rgba(139, 92, 246, 0.2);
+}
+
+
+/* White hamburger icon */
+
+.custom-navbar .navbar-toggler-icon {
+
+    filter: invert(1);
+}
+
+.navbar-brand {
+    color: #8B5CF6;
+    font-family: "Playwrite NG Modern";
+    font-weight: 600;
+}
