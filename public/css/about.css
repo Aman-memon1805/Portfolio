@@ -1,317 +1,202 @@
-/* =========================================
-   ABOUT SECTION
-========================================= */
+/* About Section */
 
 .about-section {
-    position: relative;
-    padding: 100px 0;
-    background-color: #07070A;
-    overflow: hidden;
+    padding: 90px 0;
+    background-color: #101111;
+    color: #F2F2EE;
+    border-bottom: 1px solid #2B2E2C;
 }
 
 
-/* =========================================
-   SECTION HEADING
-========================================= */
+/* Section Heading */
 
 .about-heading {
     display: flex;
     align-items: center;
     gap: 10px;
-
-    margin-bottom: 50px;
+    margin-bottom: 45px;
 
     font-family: "JetBrains Mono", monospace;
     font-size: 0.9rem;
     letter-spacing: 2px;
 }
 
-.section-number {
-    color: #8B5CF6;
+.about-heading .section-number {
+    color: #D9824B !important;
 }
 
-.section-label {
-    color: #94A3B8;
+.about-heading .section-label {
+    color: #9A9D98 !important;
 }
 
 
-/* =========================================
-   IMAGE
-========================================= */
+/* Image */
 
 .about-image-wrapper {
     position: relative;
-
     width: 320px;
     height: 380px;
-
     margin: auto;
 }
 
-
-/* Glow behind image */
-
 .about-image-glow {
-    position: absolute;
-
-    width: 100%;
-    height: 100%;
-
-    top: 15px;
-    left: 15px;
-
-    border-radius: 20px;
-
-    background: linear-gradient(
-        135deg,
-        #8B5CF6,
-        #38BDF8
-    );
-
-    opacity: 0.4;
-
-    filter: blur(15px);
+    display: none;
 }
-
-
-/* Actual Image */
 
 .about-image {
     position: relative;
-
     width: 100%;
     height: 100%;
-
     object-fit: cover;
 
-    border-radius: 20px;
-
-    border: 1px solid rgba(139, 92, 246, 0.3);
+    border-radius: 6px;
+    border: 1px solid #2B2E2C;
 
     z-index: 2;
-
-    transition: transform 0.4s ease;
 }
-
 
 .about-image-wrapper:hover .about-image {
-    transform: translate(-5px, -5px);
+    border-color: #D9824B;
 }
 
 
-/* Developer Icon */
+/* Developer Badge */
 
 .developer-badge {
     position: absolute;
+    right: -15px;
+    bottom: -15px;
 
-    right: -20px;
-    bottom: -20px;
-
-    width: 60px;
-    height: 60px;
+    width: 55px;
+    height: 55px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    background: #111116;
+    background-color: #181A19;
+    border: 1px solid #D9824B;
+    border-radius: 6px;
 
-    border: 1px solid rgba(139, 92, 246, 0.4);
-
-    border-radius: 15px;
-
-    color: #A78BFA;
-
-    font-size: 1.5rem;
+    color: #D9824B !important;
+    font-size: 1.3rem;
 
     z-index: 3;
-
-    box-shadow:
-        0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
 
-/* =========================================
-   ABOUT CONTENT
-========================================= */
+/* About Content */
 
 .about-content h2 {
-    font-family: "Space Grotesk", sans-serif;
-
-    color: #F8FAFC;
-
+    color: #F2F2EE !important;
     font-size: clamp(2rem, 4vw, 3rem);
-
     font-weight: 600;
-
     line-height: 1.2;
-
-    margin-bottom: 25px;
+    margin-bottom: 20px;
 }
 
+.about-content .gradient-text {
+    color: #D9824B !important;
 
-.gradient-text {
-    background: linear-gradient(
-        135deg,
-        #8B5CF6,
-        #38BDF8
-    );
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-    background-clip: text;
+    background: none !important;
+    -webkit-text-fill-color: #D9824B !important;
 }
-
 
 .about-content > p {
-    color: #94A3B8;
-
+    color: #9A9D98 !important;
     font-size: 1rem;
-
-    line-height: 1.8;
-
-    margin-bottom: 15px;
-}
-
-
-/* =========================================
-   STAT CARDS
-========================================= */
-
-.about-stats {
-    display: grid;
-
-    grid-template-columns: repeat(3, 1fr);
-
-    gap: 15px;
-
-    margin-top: 30px;
-    margin-bottom: 35px;
-}
-
-
-.stat-card {
-    padding: 20px 15px;
-
-    text-align: center;
-
-    background: rgba(17, 17, 22, 0.7);
-
-    border: 1px solid #252530;
-
-    border-radius: 12px;
-
-    transition: all 0.3s ease;
-}
-
-
-.stat-card:hover {
-    transform: translateY(-5px);
-
-    border-color: rgba(139, 92, 246, 0.6);
-
-    box-shadow:
-        0 10px 30px rgba(139, 92, 246, 0.1);
-}
-
-
-.stat-card h3 {
-    color: #A78BFA;
-
-    font-family: "Space Grotesk", sans-serif;
-
-    font-size: 1.7rem;
-
-    font-weight: 700;
-
-    margin-bottom: 5px;
-}
-
-
-.stat-card p {
-    color: #64748B;
-
-    font-size: 0.85rem;
-
-    margin: 0;
-}
-
-
-/* =========================================
-   SOCIAL LINKS
-========================================= */
-
-.connect-title {
-    color: #64748B;
-
-    font-family: "JetBrains Mono", monospace;
-
-    font-size: 0.85rem;
-
+    line-height: 1.7;
     margin-bottom: 12px;
 }
 
 
-.about-socials {
-    display: flex;
+/* Stats */
 
-    flex-wrap: wrap;
-
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
+
+    margin-top: 25px;
+    margin-bottom: 30px;
 }
 
+.stat-card {
+    padding: 18px 12px;
+    text-align: center;
+
+    background-color: #181A19 !important;
+    border: 1px solid #2B2E2C;
+    border-radius: 6px;
+}
+
+.stat-card:hover {
+    border-color: #D9824B;
+}
+
+.stat-card h3 {
+    color: #D9824B !important;
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+}
+
+.stat-card p {
+    color: #9A9D98 !important;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+
+/* Social Links */
+
+.connect-title {
+    color: #9A9D98 !important;
+
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.85rem;
+
+    margin-bottom: 10px;
+}
+
+.about-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
 
 .about-socials a {
     display: flex;
-
     align-items: center;
-
     gap: 8px;
 
-    padding: 10px 16px;
+    padding: 9px 14px;
 
-    text-decoration: none;
+    color: #9A9D98 !important;
+    background-color: #181A19;
 
-    color: #94A3B8;
-
-    background: rgba(17, 17, 22, 0.7);
-
-    border: 1px solid #252530;
-
-    border-radius: 8px;
+    border: 1px solid #2B2E2C;
+    border-radius: 5px;
 
     font-size: 0.9rem;
-
-    transition: all 0.3s ease;
+    text-decoration: none;
 }
-
 
 .about-socials a:hover {
-    color: #F8FAFC;
+    color: #D9824B !important;
+    border-color: #D9824B;
+}
 
-    border-color: #8B5CF6;
-
-    transform: translateY(-3px);
-
-    box-shadow:
-        0 5px 20px rgba(139, 92, 246, 0.15);
+.about-socials a i {
+    color: inherit !important;
 }
 
 
-.about-socials a:hover i {
-    color: #A78BFA;
-}
-
-
-/* =========================================
-   MOBILE RESPONSIVE
-========================================= */
+/* Mobile */
 
 @media (max-width: 991px) {
 
     .about-section {
-        padding: 80px 0;
+        padding: 75px 0;
     }
 
     .about-heading {
@@ -325,12 +210,12 @@
     .about-image-wrapper {
         width: 280px;
         height: 340px;
+        margin-bottom: 35px;
     }
 
     .about-socials {
         justify-content: center;
     }
-
 }
 
 

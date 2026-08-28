@@ -1,15 +1,13 @@
-/* =========================================
-   PROJECTS SECTION
-========================================= */
+/* Projects Section */
 
 .projects-section {
-    position: relative;
-    padding: 100px 0;
-    background: #07070A;
+    padding: 90px 0;
+    background-color: #101111;
+    border-bottom: 1px solid #2B2E2C;
 }
 
 
-/* Section label */
+/* Section Heading */
 
 .projects-heading {
     display: flex;
@@ -24,7 +22,7 @@
 }
 
 .projects-heading .section-number {
-    color: #8B5CF6;
+    color: #D9824B;
 }
 
 .projects-heading .section-label {
@@ -32,76 +30,51 @@
 }
 
 
-/* =========================================
-   MAIN TITLE
-========================================= */
+/* Main Title */
 
 .projects-title {
     max-width: 650px;
-    margin-bottom: 60px;
+    margin-bottom: 50px;
 }
 
 .projects-title h2 {
     color: #F8FAFC;
-
-    font-family: "Space Grotesk", sans-serif;
-
     font-size: clamp(2rem, 4vw, 3rem);
     font-weight: 600;
-
     margin-bottom: 15px;
 }
 
 .projects-title p {
     color: #94A3B8;
-
     line-height: 1.7;
 }
 
 
-/* =========================================
-   PROJECT CARD
-========================================= */
+/* Project Card */
 
 .project-card {
-    position: relative;
+    margin-bottom: 55px;
 
-    margin-bottom: 70px;
+    background-color: #181A19;
 
-    background: rgba(17, 17, 22, 0.65);
-
-    border: 1px solid #252530;
-
-    border-radius: 18px;
+    border: 1px solid #2B2E2C;
+    border-radius: 6px;
 
     overflow: hidden;
-
-    transition: all 0.4s ease;
 }
 
 .project-card:hover {
-    transform: translateY(-5px);
-
-    border-color: rgba(139, 92, 246, 0.45);
-
-    box-shadow:
-        0 20px 60px rgba(0, 0, 0, 0.35),
-        0 0 30px rgba(139, 92, 246, 0.06);
+    border-color: #D9824B;
 }
 
 
-/* =========================================
-   PROJECT IMAGE
-========================================= */
+/* Project Image */
 
 .project-image {
     position: relative;
-
     height: 390px;
-
     overflow: hidden;
-
-    background: #111116;
+    background-color: #151716;
 }
 
 .project-image img {
@@ -110,35 +83,14 @@
 
     object-fit: cover;
     object-position: top;
-
-    transition: transform 0.5s ease;
 }
-
-.project-card:hover .project-image img {
-    transform: scale(1.03);
-}
-
-
-/* Subtle overlay */
 
 .project-image-overlay {
-    position: absolute;
-
-    inset: 0;
-
-    background: linear-gradient(
-        135deg,
-        rgba(139, 92, 246, 0.08),
-        transparent
-    );
-
-    pointer-events: none;
+    display: none;
 }
 
 
-/* =========================================
-   PROJECT CONTENT
-========================================= */
+/* Project Content */
 
 .project-content {
     padding: 40px;
@@ -147,12 +99,11 @@
 .project-number {
     display: inline-block;
 
-    color: #8B5CF6;
+    color: #D9824B;
 
     font-family: "JetBrains Mono", monospace;
 
     font-size: 0.75rem;
-
     letter-spacing: 1.5px;
 
     margin-bottom: 12px;
@@ -161,10 +112,7 @@
 .project-content h3 {
     color: #F8FAFC;
 
-    font-family: "Space Grotesk", sans-serif;
-
     font-size: 1.8rem;
-
     font-weight: 600;
 
     margin-bottom: 15px;
@@ -179,75 +127,62 @@
 }
 
 
-/* =========================================
-   TECHNOLOGIES
-========================================= */
+/* Technologies */
 
 .project-tech {
     display: flex;
-
     flex-wrap: wrap;
-
-    gap: 8px;
+    gap: 10px;
 
     margin-bottom: 25px;
 }
 
 .project-tech span {
-    padding: 6px 11px;
+    padding: 9px 14px;
 
-    color: #A78BFA;
+    color: #9A9D98;
 
-    background: rgba(139, 92, 246, 0.08);
+    background-color: #101111;
 
-    border: 1px solid rgba(139, 92, 246, 0.15);
-
-    border-radius: 6px;
+    border: 1px solid #2B2E2C;
+    border-radius: 5px;
 
     font-family: "JetBrains Mono", monospace;
-
     font-size: 0.75rem;
 }
 
+.project-tech span:hover {
+    color: #D9824B;
+    border-color: #D9824B;
+}
 
-/* =========================================
-   PROJECT LINKS
-========================================= */
+
+/* Project Links */
 
 .project-links {
     display: flex;
-
     gap: 20px;
 }
 
 .project-links a {
     display: inline-flex;
-
     align-items: center;
-
     gap: 7px;
 
-    color: #CBD5E1;
+    color: #9A9D98;
 
     text-decoration: none;
 
     font-size: 0.9rem;
-
     font-weight: 500;
-
-    transition: all 0.3s ease;
 }
 
 .project-links a:hover {
-    color: #38BDF8;
-
-    transform: translateY(-2px);
+    color: #D9824B;
 }
 
 
-/* =========================================
-   RESPONSIVE
-========================================= */
+/* Responsive */
 
 @media (max-width: 991px) {
 
@@ -265,7 +200,7 @@
 @media (max-width: 768px) {
 
     .projects-section {
-        padding: 80px 0;
+        padding: 75px 0;
     }
 
     .projects-heading {

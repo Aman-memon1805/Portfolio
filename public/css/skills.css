@@ -1,158 +1,91 @@
-/* =========================================
-   SKILLS SECTION
-========================================= */
+/* Skills Section */
 
 .skills-section {
-    position: relative;
-
-    padding: 100px 0;
-
-    background: #07070A;
-
-    overflow: hidden;
+    padding: 90px 0;
+    background-color: #101111;
+    color: #F8FAFC;
+    border-bottom: 1px solid #2B2E2C;
 }
 
 
-/* =========================================
-   SECTION LABEL
-========================================= */
+/* Section Heading */
 
 .skills-heading {
     display: flex;
-
     align-items: center;
-
     gap: 10px;
-
     margin-bottom: 20px;
 
     font-family: "JetBrains Mono", monospace;
-
     font-size: 0.9rem;
-
     letter-spacing: 2px;
 }
 
-
 .skills-heading .section-number {
-    color: #8B5CF6;
+    color: #D9824B;
 }
-
 
 .skills-heading .section-label {
     color: #94A3B8;
 }
 
 
-/* =========================================
-   MAIN TITLE
-========================================= */
+/* Main Title */
 
 .skills-title {
     max-width: 650px;
-
     margin-bottom: 40px;
 }
 
-
 .skills-title h2 {
-
-    font-family: "Space Grotesk", sans-serif;
-
     font-size: clamp(2rem, 4vw, 3rem);
-
     font-weight: 600;
-
     color: #F8FAFC;
-
     margin-bottom: 15px;
 }
 
-
-.gradient-text {
-
-    background: linear-gradient(
-        135deg,
-        #8B5CF6,
-        #38BDF8
-    );
-
-    -webkit-background-clip: text;
-
-    -webkit-text-fill-color: transparent;
-
-    background-clip: text;
+.skills-title .gradient-text {
+    color: #D9824B;
+    background: none;
+    -webkit-text-fill-color: #D9824B;
 }
 
-
 .skills-title p {
-
     color: #94A3B8;
-
     line-height: 1.7;
-
     margin: 0;
 }
 
 
-/* =========================================
-   CATEGORY CARD
-========================================= */
+/* Skill Category */
 
 .skill-category-card {
-
     height: 100%;
+    padding: 25px;
 
-    padding: 28px;
-
-    background: rgba(17, 17, 22, 0.65);
-
-    border: 1px solid #252530;
-
-    border-radius: 14px;
-
-    transition: all 0.3s ease;
+    background-color: #181A19;
+    border: 1px solid #2B2E2C;
+    border-radius: 6px;
 }
-
 
 .skill-category-card:hover {
-
-    transform: translateY(-5px);
-
-    border-color: rgba(139, 92, 246, 0.5);
-
-    box-shadow:
-        0 15px 40px rgba(0, 0, 0, 0.3),
-        0 0 25px rgba(139, 92, 246, 0.08);
+    border-color: #D9824B;
 }
 
 
-/* =========================================
-   CATEGORY TITLE
-========================================= */
+/* Category Title */
 
 .skill-category-title {
-
     display: flex;
-
     align-items: center;
-
-    gap: 14px;
-
-    margin-bottom: 25px;
+    gap: 12px;
+    margin-bottom: 20px;
 }
 
-
 .skill-category-title h3 {
-
-    color: #F8FAFC;
-
-    font-family: "Space Grotesk", sans-serif;
-
-    font-size: 1.2rem;
-
+    color: #D9824B;
+    font-size: 1.15rem;
     font-weight: 600;
-
     margin: 0;
 }
 
@@ -160,135 +93,97 @@
 /* Category Icon */
 
 .category-icon {
-
-    width: 42px;
-    height: 42px;
+    width: 40px;
+    height: 40px;
 
     display: flex;
-
     justify-content: center;
     align-items: center;
 
-    border-radius: 10px;
+    background-color: #101111;
+    border: 1px solid #2B2E2C;
+    border-radius: 5px;
 
-    background: rgba(139, 92, 246, 0.1);
-
-    border: 1px solid rgba(139, 92, 246, 0.2);
-
-    color: #A78BFA;
-
-    font-size: 1.2rem;
+    font-size: 1.1rem;
 }
 
 
-/* =========================================
-   SKILLS LIST
-========================================= */
+/* Skills List */
 
 .skill-list {
-
     display: flex;
-
     flex-wrap: wrap;
-
-    gap: 12px;
+    gap: 10px;
 }
 
 
 /* Individual Skill */
 
 .skill-item {
-
     display: flex;
-
     align-items: center;
-
     gap: 8px;
 
-    padding: 10px 14px;
+    padding: 9px 14px;
 
-    background: #0D0D12;
+    color: #9A9D98 !important;
+    background-color: #181A19;
 
-    border: 1px solid #252530;
-
-    border-radius: 8px;
-
-    color: #94A3B8;
+    border: 1px solid #2B2E2C;
+    border-radius: 5px;
 
     font-size: 0.9rem;
-
-    transition: all 0.3s ease;
 }
 
+
+/* Skill Icon */
 
 .skill-item i {
-
-    font-size: 1.2rem;
-
-    color: #A78BFA;
-
-    transition: all 0.3s ease;
+    font-size: 1.1rem;
+    color: inherit !important;
 }
 
 
-/* Skill Hover */
+/* Hover */
 
 .skill-item:hover {
-
-    color: #F8FAFC;
-
-    border-color: rgba(56, 189, 248, 0.5);
-
-    transform: translateY(-2px);
-
-    background: rgba(56, 189, 248, 0.04);
+    color: #D9824B !important;
+    border-color: #D9824B;
 }
-
 
 .skill-item:hover i {
-
-    color: #38BDF8;
+    color: inherit !important;
 }
 
 
-/* =========================================
-   TOOLS CARD
-========================================= */
+/* Tools Card */
 
 .tools-card {
-
     margin-top: 5px;
 }
 
 
-/* =========================================
-   MOBILE
-========================================= */
+/* Mobile */
 
 @media (max-width: 768px) {
 
     .skills-section {
-        padding: 80px 0;
+        padding: 75px 0;
     }
-
 
     .skills-heading {
         justify-content: center;
     }
 
-
     .skills-title {
         text-align: center;
-
         margin-left: auto;
         margin-right: auto;
     }
 
-
     .skill-category-card {
         padding: 22px;
     }
-
 
     .skill-list {
         justify-content: center;
