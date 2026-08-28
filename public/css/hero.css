@@ -1,4 +1,7 @@
 /* Hero Section */
+body{
+    background-color: #101111;
+}
 
 .hero-section {
     min-height: 100vh;
